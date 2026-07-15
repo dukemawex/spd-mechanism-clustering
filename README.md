@@ -48,3 +48,8 @@ python cluster_v2.py      # automated clustering + validation
 - Bushnaq, Braun, Sharkey (2025). *Stochastic Parameter Decomposition.* arXiv:2506.20790.
 - Braun et al. (2025). *Attribution-based Parameter Decomposition.* arXiv:2501.14926.
 - Elhage et al. (2022). *Toy Models of Superposition.* Anthropic.
+
+---
+
+## Implemented next step: hard-concrete / L0 gates
+See `next_l0_gates.py`. Result: L0 gates increased specialized components (24/38) but ARI=0.28 (below the easy soft-sigmoid 0.53). Sharper gates help specialization, not this recovery metric — consistent with the series' specialization-bottleneck finding.
