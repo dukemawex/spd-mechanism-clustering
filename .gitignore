@@ -1,0 +1,4 @@
+.venv/
+spd/
+__pycache__/
+*.pt

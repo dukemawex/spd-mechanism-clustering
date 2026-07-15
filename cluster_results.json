@@ -1,0 +1,11 @@
+{
+  "alive": 40,
+  "H1_coactivation": {
+    "ari": 0.533,
+    "nmi": 0.474
+  },
+  "H2_attribution": {
+    "ari": 0.459,
+    "nmi": 0.378
+  }
+}
